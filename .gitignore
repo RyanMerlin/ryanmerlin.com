@@ -29,3 +29,7 @@ static/images/*/
 # Research provenance — kept in the vault bundle, never published to the public repo
 src/posts/**/evidence.md
 src/drafts/**/evidence.md
+
+# Agent config — never publish (rendered workspace context, local settings)
+.claude/
+CLAUDE.local.md
